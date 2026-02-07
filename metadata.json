@@ -1,0 +1,5 @@
+
+{
+  "name": "NEIS School Meal Search",
+  "description": "A clean and modern web application to search for school meal menus across Korea using the NEIS Open API. Users can select their local education office, search for their school, and view meal details for a specified date range."
+}
